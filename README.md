@@ -1,5 +1,7 @@
 # FUKILLA 🔥
 
+> **Status (Dec 2026): testnet prototype, not production-ready.** Canonical deployment: `fukilla-v2.testnet` (byte-identical to the verified RC artifact below). The original `fukilla.testnet` runs older bytecode and is **not** canonical. Known critical finding F-1 (factory full-access key) is **unmitigated**; multisig + 48h timelock is a proposed roadmap, not implemented. Built for NEAR HACKATHON 2026 security track (ended 14 Nov 2026). Do not custody real funds with this yet.
+
 **"Burn after paying."**
 
 *"Burn after paying" — the wallet self-destructs after the task ends; all remaining funds return to the owner. Nothing is lost.*
